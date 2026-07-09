@@ -1,0 +1,4 @@
+Composite: When I log in to Demo Web Shop with email `$email` and password `$password`
+When I enter `$email` in field located by `id(Email)`
+When I enter `$password` in field located by `id(Password)`
+When I click on element located by `buttonName(Log in)`

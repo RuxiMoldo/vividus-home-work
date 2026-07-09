@@ -1,0 +1,14 @@
+project.description = 'Automation tests for L&D SQE home task: EPAM.com UI, Demo Web Shop UI and Petstore API'
+group = 'org.epam.ld.sqe.hometask'
+
+ext.buildSystemPath = "${System.env.VIVIDUS_BUILD_SYSTEM_HOME?:buildSystemRootDir}/${buildSystemVersion}"
+
+apply from: "${buildSystemPath}/vividus-test-project.gradle"
+
+dependencies {
+    implementation platform('org.vividus:vividus-bom:0.6.18')
+    implementation('org.vividus:vividus')
+    implementation('org.vividus:vividus-plugin-web-app')
+    implementation('org.vividus:vividus-plugin-rest-api')
+    implementation('org.vividus:vividus-plugin-json')
+}
